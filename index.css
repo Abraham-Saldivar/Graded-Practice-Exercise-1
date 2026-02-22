@@ -1,0 +1,19 @@
+.headerName{
+width: "100%";
+text-align: center;
+background-color: #3E176F;
+color: #fefefe;
+padding: 25px;
+margin: 0;
+}
+
+.planning-header{
+    font-size: 30px;
+    padding-left: 25px;
+}
+
+body{
+    margin: 0;    
+    background-color: #F7D03E;
+    font-family: "Open Sans", sans-serif;
+}
